@@ -19,6 +19,11 @@ spec:
         - name: content
           mountPath: /usr/share/nginx/html
           readOnly: true
+        env:
+        - name: DEMO_GREETING
+          value: "Hello from the environment"
+        - name: DEMO_FAREWELL
+          value: "Such a sweet sorrow"
       volumes:
       - name: content
         configMap:
