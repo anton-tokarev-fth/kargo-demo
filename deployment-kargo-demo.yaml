@@ -18,7 +18,7 @@ spec:
           value: Hello from the environment
         - name: DEMO_FAREWELL
           value: Such a sweet sorrow
-        image: public.ecr.aws/nginx/nginx:1.31.11
+        image: public.ecr.aws/nginx/nginx:1.31.3
         name: nginx
         volumeMounts:
         - mountPath: /usr/share/nginx/html
